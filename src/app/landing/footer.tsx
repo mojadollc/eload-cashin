@@ -7,7 +7,7 @@ export default function LandingFooter() {
         <div className="grid sm:grid-cols-4 gap-8 mb-10">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <img src="/icons/icon-192.png" alt="CashIn Tap" className="w-12 h-12" />
+              <img src="/logo.png" alt="CashIn Tap" className="h-10 w-auto" />
             </div>
             <p className="text-sm leading-relaxed">Your trusted digital wallet for e-load, cash out, and more.</p>
           </div>

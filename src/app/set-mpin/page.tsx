@@ -110,8 +110,8 @@ export default function SetMpinPage() {
     <div className="min-h-screen flex items-center justify-center p-4">
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
-          <div className="w-16 h-16 bg-[#038E80]/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
-            <Shield size={28} className="text-[#038E80]" />
+          <div className="w-20 h-20 rounded-3xl mx-auto mb-4 overflow-hidden">
+            <img src="/icons/icon-192.png" alt="CashIn Tap" className="w-full h-full object-contain" />
           </div>
           <h1 className="text-xl font-bold text-gray-800">Set Your MPIN</h1>
           <p className="text-gray-500 text-sm mt-2">

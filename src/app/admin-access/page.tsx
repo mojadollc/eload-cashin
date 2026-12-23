@@ -55,7 +55,7 @@ function AdminAccessForm() {
     <div className="min-h-screen flex items-center justify-center bg-gray-50 p-4">
       <div className="w-full max-w-sm bg-white rounded-2xl shadow-sm border border-gray-100 p-8 space-y-4">
         <div className="text-center mb-2">
-          <img src="/icons/icon-192.png" alt="CashIn Tap" className="w-14 h-14 mx-auto mb-2" />
+          <img src="/icons/icon-192.png" alt="CashIn Tap" className="w-14 h-14 mx-auto mb-2 rounded-2xl" />
           <p className="text-sm text-gray-500">Admin Sign In</p>
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">

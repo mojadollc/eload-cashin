@@ -196,9 +196,9 @@ function LoginForm() {
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
           <Link href="/">
-            <div className="w-20 h-20 rounded-3xl mx-auto mb-4 flex items-center justify-center"
+            <div className="w-20 h-20 rounded-3xl mx-auto mb-4 flex items-center justify-center overflow-hidden"
               style={{ background: "linear-gradient(135deg, #038E80, #0ea5e9)", boxShadow: "0 12px 32px -6px rgba(3,142,128,0.4)" }}>
-              <img src="/icons/icon-192.png" alt="CashIn Tap" className="w-12 h-12" />
+              <img src="/icons/icon-192.png" alt="CashIn Tap" className="w-14 h-14 object-contain" />
             </div>
           </Link>
           <h1 className="text-[20px] font-bold text-slate-900">CashIn Tap</h1>
