@@ -1,7 +1,19 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Search, Wallet, Smartphone, ArrowDownCircle, Shield, ChevronRight, MessageCircle } from "lucide-react";
 import LandingNav from "@/app/landing/nav";
 import LandingFooter from "@/app/landing/footer";
+
+export const metadata: Metadata = {
+  title: "Help Center — FAQs, E-Load, Cash Out & Wallet Support",
+  description: "Get answers to common questions about CashIn Tap: how to fund your wallet, buy e-load, cash out to GCash or bank, reset MPIN, and more.",
+  alternates: { canonical: "https://cashin-tap.com/help-center" },
+  openGraph: {
+    title: "CashIn Tap Help Center — FAQs & Support",
+    description: "Find answers about e-load, cash out, wallet funding, account security, and more.",
+    url: "https://cashin-tap.com/help-center",
+  },
+};
 
 const categories = [
   {
@@ -82,8 +94,19 @@ const faqs = [
 ];
 
 export default function HelpCenterPage() {
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+
   return (
     <div className="min-h-screen bg-white text-[#17202A]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <LandingNav />
 
       {/* Hero */}

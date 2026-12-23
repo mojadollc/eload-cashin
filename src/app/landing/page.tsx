@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight, Shield, Zap, Smartphone, ArrowDownCircle,
@@ -5,6 +6,31 @@ import {
 } from "lucide-react";
 import LandingNav from "./nav";
 import LandingFooter from "./footer";
+
+export const metadata: Metadata = {
+  title: "CashIn Tap — Digital Wallet, E-Load & Cash Out Philippines",
+  description: "Buy e-load for Globe, Smart, DITO, TM, TNT & Sun. Cash out to GCash, Maya, or any bank. Fast, secure digital wallet for Filipinos. Register free today.",
+  alternates: { canonical: "https://cashin-tap.com" },
+  openGraph: {
+    title: "CashIn Tap — Digital Wallet, E-Load & Cash Out Philippines",
+    description: "Buy e-load for Globe, Smart, DITO, TM, TNT & Sun. Cash out to GCash, Maya, or any bank. Fast, secure digital wallet for Filipinos.",
+    url: "https://cashin-tap.com",
+    images: [{ url: "/logo.png", width: 1200, height: 630, alt: "CashIn Tap" }],
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  name: "CashIn Tap",
+  url: "https://cashin-tap.com",
+  logo: "https://cashin-tap.com/logo.png",
+  description: "Fast and secure digital wallet for Filipinos. Buy e-load, cash out, and send money online.",
+  areaServed: "PH",
+  currenciesAccepted: "PHP",
+  serviceType: ["Digital Wallet", "E-Load", "Cash Out", "Money Transfer"],
+  sameAs: [],
+};
 
 const features = [
   { icon: Wallet, title: "Digital Wallet", desc: "Store, manage, and track your money securely — your balance is always up to date.", color: "bg-teal-50 text-teal-600" },
@@ -30,7 +56,7 @@ const testimonials = [
 export default function LandingPage() {
   return (
     <div className="min-h-screen bg-white text-[#17202A] overflow-x-hidden">
-
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <LandingNav />
 
       {/* Hero */}

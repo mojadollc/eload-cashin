@@ -1,7 +1,19 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Shield, Lock, Eye, Key, AlertTriangle, CheckCircle, ArrowRight, Server, RefreshCw, Fingerprint } from "lucide-react";
 import LandingNav from "@/app/landing/nav";
 import LandingFooter from "@/app/landing/footer";
+
+export const metadata: Metadata = {
+  title: "Security — Bank-Grade Protection for Your Money",
+  description: "CashIn Tap uses TLS 1.3 encryption, OTP verification, bcrypt hashing, MPIN, fraud monitoring, and immutable ledger to keep your money and data safe.",
+  alternates: { canonical: "https://cashin-tap.com/security" },
+  openGraph: {
+    title: "CashIn Tap Security — Bank-Grade Protection",
+    description: "8 layers of security protecting your account and money. OTP, MPIN, encryption, fraud monitoring and more.",
+    url: "https://cashin-tap.com/security",
+  },
+};
 
 const pillars = [
   {

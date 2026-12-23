@@ -1,7 +1,19 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Target, Heart, Zap } from "lucide-react";
 import LandingNav from "@/app/landing/nav";
 import LandingFooter from "@/app/landing/footer";
+
+export const metadata: Metadata = {
+  title: "About Us — Building Financial Services for Filipinos",
+  description: "CashIn Tap is a Filipino fintech company building fast, affordable digital wallet services for everyday Filipinos. Learn our story, mission, and values.",
+  alternates: { canonical: "https://cashin-tap.com/about" },
+  openGraph: {
+    title: "About CashIn Tap — Filipino Fintech Company",
+    description: "We're building the financial layer for everyday Filipinos. Fast, affordable, and accessible to everyone.",
+    url: "https://cashin-tap.com/about",
+  },
+};
 
 const values = [
   {

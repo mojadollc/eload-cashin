@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import LandingNav from "@/app/landing/nav";
 import LandingFooter from "@/app/landing/footer";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy — How We Protect Your Data",
+  description: "CashIn Tap's privacy policy explains how we collect, use, and protect your personal data in compliance with the Data Privacy Act of 2012 (RA 10173) of the Philippines.",
+  alternates: { canonical: "https://cashin-tap.com/privacy-policy" },
+};
 
 const sections = [
   {

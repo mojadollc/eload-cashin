@@ -6,10 +6,51 @@ import { LocationTracker } from "@/components/shared/location-tracker";
 import { BrandingProvider } from "@/components/shared/branding-provider";
 import { prisma } from "@/lib/database/prisma";
 
+const BASE_URL = "https://cashin-tap.com";
+
 export const metadata: Metadata = {
-  title: "CashIn Tap",
-  description: "Your digital wallet for e-load, cash out, and more.",
+  metadataBase: new URL(BASE_URL),
+  title: {
+    default: "CashIn Tap — Digital Wallet, E-Load & Cash Out Philippines",
+    template: "%s | CashIn Tap",
+  },
+  description: "CashIn Tap is a fast, secure digital wallet in the Philippines. Buy e-load for Globe, Smart, DITO, TM, TNT & Sun. Cash out anytime. Send money instantly. Register free today.",
+  keywords: [
+    "digital wallet Philippines", "e-load Philippines", "buy load online", "cash out Philippines",
+    "send money Philippines", "online wallet Philippines", "Globe load", "Smart load", "DITO load",
+    "TM load", "TNT load", "Sun load", "mobile load Philippines", "e-wallet Philippines",
+    "cashout online Philippines", "fintech Philippines", "load wallet app", "CashIn Tap",
+    "buy mobile load", "instant cash out", "digital payments Philippines",
+  ],
+  authors: [{ name: "CashIn Tap", url: BASE_URL }],
+  creator: "CashIn Tap",
+  publisher: "CashIn Tap",
   manifest: "/manifest.json",
+  alternates: { canonical: BASE_URL },
+  openGraph: {
+    type: "website",
+    locale: "en_PH",
+    url: BASE_URL,
+    siteName: "CashIn Tap",
+    title: "CashIn Tap — Digital Wallet, E-Load & Cash Out Philippines",
+    description: "Buy e-load, cash out, and send money instantly with CashIn Tap — the Philippines' fast and secure digital wallet.",
+    images: [{ url: "/logo.png", width: 1200, height: 630, alt: "CashIn Tap" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CashIn Tap — Digital Wallet, E-Load & Cash Out Philippines",
+    description: "Buy e-load, cash out, and send money instantly with CashIn Tap.",
+    images: ["/logo.png"],
+    creator: "@cashintap",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
+  verification: {
+    google: "",
+  },
 };
 // Note: title is also updated client-side by BrandingProvider when appName is set in DB
 

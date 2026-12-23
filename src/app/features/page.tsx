@@ -1,7 +1,19 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Wallet, Smartphone, ArrowDownCircle, Shield, Zap, CheckCircle, ArrowRight, RefreshCw, Bell, QrCode } from "lucide-react";
 import LandingNav from "@/app/landing/nav";
 import LandingFooter from "@/app/landing/footer";
+
+export const metadata: Metadata = {
+  title: "Features — E-Load, Cash Out, Digital Wallet & More",
+  description: "Explore all CashIn Tap features: buy e-load for Globe, Smart, DITO, TM, TNT & Sun, cash out to GCash or any bank, QR Pay, real-time notifications, and bank-grade security.",
+  alternates: { canonical: "https://cashin-tap.com/features" },
+  openGraph: {
+    title: "CashIn Tap Features — E-Load, Cash Out, Digital Wallet",
+    description: "Everything you need in one app: e-load, cash out, wallet funding, QR Pay, and more.",
+    url: "https://cashin-tap.com/features",
+  },
+};
 
 const features = [
   {
