@@ -143,6 +143,28 @@ async function main() {
     });
   }
 
+  const existingDemo = await prisma.user.findUnique({ where: { mobile: "09111111111" } });
+  if (!existingDemo) {
+    const demo = await prisma.user.create({
+      data: {
+        userId: "USR-0000002",
+        firstName: "Demo",
+        lastName: "User",
+        mobile: "09111111111",
+        email: "demo@cashintap.com",
+        passwordHash: await bcrypt.hash("Demo@1234", 12),
+        role: "USER" as any,
+        status: "ACTIVE" as any,
+        mobileVerified: true,
+        emailVerified: true,
+        referralCode: "DEMO001",
+      },
+    });
+    await prisma.wallet.create({
+      data: { walletId: "WAL-0000002", accountNumber: "8800000002", userId: demo.id },
+    });
+  }
+
   console.log("✅ Seed complete");
 }
 
