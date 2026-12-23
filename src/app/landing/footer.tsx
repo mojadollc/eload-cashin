@@ -14,7 +14,7 @@ export default function LandingFooter() {
           {[
             { title: "Product", links: [{ label: "Features", href: "/features" }, { label: "Security", href: "/security" }] },
             { title: "Company", links: [{ label: "About", href: "/about" }, { label: "Blog", href: "/blog" }, { label: "Careers", href: "/careers" }] },
-            { title: "Support", links: [{ label: "Help Center", href: "/help-center" }, { label: "Contact", href: "/contact" }, { label: "Privacy Policy", href: "/privacy-policy" }] },
+            { title: "Support", links: [{ label: "Help Center", href: "/help-center" }, { label: "Contact", href: "/contact" }, { label: "Privacy Policy", href: "/privacy-policy" }, { label: "Delete Account", href: "/delete-account" }] },
           ].map(({ title, links }) => (
             <div key={title}>
               <p className="text-white font-semibold mb-4 text-sm">{title}</p>
